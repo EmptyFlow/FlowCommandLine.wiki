@@ -1,4 +1,9 @@
-All supported for mapping in result model types:
+All supported for mapping in result model properties:
 
 * int, long - examples `-p=1` `-p=20` `-p=10023423`
+* double, float - examples `-p=0.1` `-p=12.34545` `-p=1002.3423`
 * IEnumerable\<int\>, List\<int\>, IEnumerable\<long\>, List\<long\> - examples `-p=1,2,3,4` `-p=10010,300054005,5040450`
+* IEnumerable\<double\>, List\<double\>, IEnumerable\<float\>, List\<float\> - examples `-p=0.1,0.2,0.3,0.4` `-p=10.010,30005.4005,504.0450`
+* DateOnly - examples `-p=2025-04-20`
+* DateTime - examples `-p=2025-04-20T12:00:34`
+* TimeSpan - examples `-p=12:00:34`
