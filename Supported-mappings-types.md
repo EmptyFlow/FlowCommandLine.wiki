@@ -7,3 +7,5 @@ All supported for mapping in result model properties:
 * DateOnly - examples `-p=2025-04-20`
 * DateTime - examples `-p=2025-04-20T12:00:34`
 * TimeSpan - examples `-p=12:00:34`
+* string - examples `-p=MyStringValue` `-p="My String Value In Quotes"`
+* IEnumerable\<string\>, List\<string\> - examples `-p=MyStringValue1 MyStringValue2 MyStringValue3` `-p="Value With Spaces" ValueWithoutSpaces`
