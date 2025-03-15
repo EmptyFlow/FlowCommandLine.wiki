@@ -1,4 +1,4 @@
-All supported for mapping in result model properties:
+All supported types for mapping in result model properties:
 
 * int, long - examples `-p=1` `-p=20` `-p=10023423`
 * double, float - examples `-p=0.1` `-p=12.34545` `-p=1002.3423`
