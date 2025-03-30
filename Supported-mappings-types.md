@@ -1,5 +1,6 @@
 All supported types for mapping to result model properties:
 
+* bool - examples `-p1` or `-p1=true` will be true, not fill parameter or `-p1=false` will be false
 * int, long - examples `-p=1` `-p=20` `-p=10023423`
 * double, float - examples `-p=0.1` `-p=12.34545` `-p=1002.3423`
 * IEnumerable\<int\>, List\<int\>, IEnumerable\<long\>, List\<long\> - examples `-p=1,2,3,4` `-p=10010,300054005,5040450`
