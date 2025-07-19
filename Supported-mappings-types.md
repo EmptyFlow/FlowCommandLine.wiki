@@ -11,4 +11,4 @@ All supported types for mapping to result model properties:
 * string - examples `-p=MyStringValue` `-p="My String Value In Quotes"`
 * IEnumerable\<string\>, List\<string\> - examples `-p=MyStringValue1 MyStringValue2 MyStringValue3` `-p="Value With Spaces" ValueWithoutSpaces`
 * CommandLineRange\<int\> - examples `-p=1-100` `-p=500-80000`
-* CommandLineRange\<double\>, CommandLineRange\<float\> - examples `-p=1.1-1.100` `-p=345.20-8543.558`
+* CommandLineRange\<double\>, CommandLineRange\<float\>, CommandLineRange\<decimal\> - examples `-p=1.1-1.100` `-p=345.20-8543.558`
